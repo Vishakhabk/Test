@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "projectName": "awsqa111226Large FRS",
+  "generatedAt": "2026-12-14T11:06:42.647Z",
+  "source": "golden-repo-guidance",
+  "options": {
+    "ui": [
+      "react",
+      "vue"
+    ],
+    "backend": [
+      "node"
+    ],
+    "database": [
+      "mysql",
+      "sqlserver",
+      "postgres",
+      "mongodb",
+      "oracle"
+    ],
+    "ai": [
+      "claude",
+      "cursor"
+    ],
+    "uiCustom": [
+      "android",
+      "prism-react"
+    ],
+    "backendCustom": [],
+    "databaseCustom": [
+      "cassandra",
+      "cockroachdb",
+      "aurora mysql"
+    ]
+  }
+}

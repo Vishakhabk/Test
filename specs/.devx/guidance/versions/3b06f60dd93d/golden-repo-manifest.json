@@ -1,0 +1,738 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T11:06:42.647Z",
+  "repoId": "1492375953",
+  "repoName": "Selected Golden Repositories",
+  "provider": "github",
+  "repoUrl": "https://github.com/Vishakhabk/Newrepo",
+  "defaultBranch": "main",
+  "allFilesMode": false,
+  "requestedFilePaths": [
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/00-governance/project-charter.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/00-governance/source-intake-status.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-context.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/glossary.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/scope-and-boundaries.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/default-threshold-settings.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-atm-usage.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-branch-cash-positioning.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-cash-order-management.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-overstock-analysis.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-profile.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-roles-and-access-control.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-settings.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-device-health.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-usage-health.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/requirements-index.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/export-and-report-specifications.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/external-touchpoints.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/prism-ui-layer-map.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/04-data-ai/conceptual-data-dictionary.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/harness-intent.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/seed-data.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/source-shapes.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/testing-with-the-harness.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/code-repo-baseline.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/delivery-model-and-gates.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/06-quality-security/access-control-and-security-relevant-requirements.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/08-evidence-decisions/decision-log.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/08-evidence-decisions/source-index.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/project-manifest.yaml",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/architecture-overview.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/audit-and-security.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/crossroads-platform-fit.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/deployment-and-scaling.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/extension-points.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/open-questions.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/platform-and-services.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/repositories-and-local-development.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/tenancy-and-deployment-model.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/breaches-alerts-and-user-inputs.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/cash-facts.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/configuration-and-rules.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/data-processing-flow.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/ddl-deviations.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/device-health.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/forecasting.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/lineage-register.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/mysql-implementation-patterns.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/physical-design-volumes-and-retention.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/reference-data.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/schema-map.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/integrations/freshness-options.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/strategy/product-overview.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/product-manifest.yaml",
+    "1492375953:cash-intelligence-golden-repo/docs/architecture-context-pack.md",
+    "1492375953:cash-intelligence-golden-repo/docs/draft-status-and-gaps.md",
+    "1492375953:cash-intelligence-golden-repo/docs/file-inventory.md",
+    "1492375953:cash-intelligence-golden-repo/docs/minimum-brd-context-pack.md",
+    "1492375953:cash-intelligence-golden-repo/docs/source-authority-and-provenance.md",
+    "1492375953:cash-intelligence-golden-repo/docs/test-harness-context-pack.md",
+    "1492375953:cash-intelligence-golden-repo/global/00-control-plane/artifact-status-model.md",
+    "1492375953:cash-intelligence-golden-repo/global/00-control-plane/golden-repo-charter.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/crossroads-abs-obligations.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-accessibility.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-agent-instructions.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-availability.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-design-rules.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-naming-and-casing.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-ui-layer.md",
+    "1492375953:cash-intelligence-golden-repo/global/04-security-privacy-regulatory/context-handling-baseline.md",
+    "1492375953:cash-intelligence-golden-repo/global/05-data-ai-governance/source-grounding-and-ai-output-standard.md",
+    "1492375953:cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md",
+    "1492375953:cash-intelligence-golden-repo/global/08-approved-patterns-templates/retrieval-friendly-content-pattern.md",
+    "1492375953:cash-intelligence-golden-repo/astra.yaml",
+    "1492375953:cash-intelligence-golden-repo/README.md",
+    "1492375953:cash-intelligence-golden-repo/repo-manifest.yaml"
+  ],
+  "includedFilePaths": [
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/audit-and-security.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/ddl-deviations.md",
+    "1492375953:cash-intelligence-golden-repo/repo-manifest.yaml",
+    "1492375953:cash-intelligence-golden-repo/global/00-control-plane/golden-repo-charter.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/00-governance/project-charter.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-naming-and-casing.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/integrations/freshness-options.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/export-and-report-specifications.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/extension-points.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/strategy/product-overview.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/code-repo-baseline.md",
+    "1492375953:cash-intelligence-golden-repo/docs/draft-status-and-gaps.md",
+    "1492375953:cash-intelligence-golden-repo/docs/minimum-brd-context-pack.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/architecture-overview.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/harness-intent.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-usage-health.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/prism-ui-layer-map.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/data-processing-flow.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-cash-order-management.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/tenancy-and-deployment-model.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/testing-with-the-harness.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/device-health.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/glossary.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/requirements-index.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/external-touchpoints.md",
+    "1492375953:cash-intelligence-golden-repo/global/00-control-plane/artifact-status-model.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/deployment-and-scaling.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/crossroads-platform-fit.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/physical-design-volumes-and-retention.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-overstock-analysis.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/project-manifest.yaml",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-accessibility.md",
+    "1492375953:cash-intelligence-golden-repo/docs/architecture-context-pack.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/scope-and-boundaries.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/forecasting.md",
+    "1492375953:cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-context.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-roles-and-access-control.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/open-questions.md",
+    "1492375953:cash-intelligence-golden-repo/docs/file-inventory.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-design-rules.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-ui-layer.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/schema-map.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-atm-usage.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/06-quality-security/access-control-and-security-relevant-requirements.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-availability.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/seed-data.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/delivery-model-and-gates.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/default-threshold-settings.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/product-manifest.yaml",
+    "1492375953:cash-intelligence-golden-repo/global/04-security-privacy-regulatory/context-handling-baseline.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/repositories-and-local-development.md",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/crossroads-abs-obligations.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/08-evidence-decisions/source-index.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/04-data-ai/conceptual-data-dictionary.md",
+    "1492375953:cash-intelligence-golden-repo/astra.yaml",
+    "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-agent-instructions.md",
+    "1492375953:cash-intelligence-golden-repo/docs/source-authority-and-provenance.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md",
+    "1492375953:cash-intelligence-golden-repo/global/05-data-ai-governance/source-grounding-and-ai-output-standard.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/configuration-and-rules.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/08-evidence-decisions/decision-log.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md",
+    "1492375953:cash-intelligence-golden-repo/docs/test-harness-context-pack.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-profile.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/breaches-alerts-and-user-inputs.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md",
+    "1492375953:cash-intelligence-golden-repo/README.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md",
+    "1492375953:cash-intelligence-golden-repo/global/08-approved-patterns-templates/retrieval-friendly-content-pattern.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/00-governance/source-intake-status.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/cash-facts.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-settings.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/mysql-implementation-patterns.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-branch-cash-positioning.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/reference-data.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/source-shapes.md",
+    "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-device-health.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/platform-and-services.md",
+    "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/lineage-register.md"
+  ],
+  "missingFilePaths": [],
+  "sourceFiles": [
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/audit-and-security.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10394
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/ddl-deviations.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3964
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/repo-manifest.yaml",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1014
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/00-control-plane/golden-repo-charter.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1366
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/00-governance/project-charter.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 923
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/personas-and-roles.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1874
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/domain/page-and-widget-catalog.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1862
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-naming-and-casing.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 5602
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/integrations/freshness-options.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 7302
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/export-and-report-specifications.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2511
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/extension-points.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3904
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/strategy/product-overview.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1196
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/code-repo-baseline.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 13020
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/docs/draft-status-and-gaps.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2555
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/docs/minimum-brd-context-pack.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2425
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-historic-eod-inventory.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4254
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/architecture-overview.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 14985
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/harness-intent.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10521
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-usage-health.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4377
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/ci-service-api.openapi.yaml",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 89948
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/prism-ui-layer-map.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 7171
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/data-processing-flow.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 13826
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-cash-order-management.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 5199
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/tenancy-and-deployment-model.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 16424
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/identity-and-access.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 20799
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/testing-with-the-harness.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 8124
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/device-health.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4630
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/glossary.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3691
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/requirements-index.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10463
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/external-touchpoints.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3552
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/00-control-plane/artifact-status-model.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 914
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/deployment-and-scaling.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 9059
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/crossroads-platform-fit.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 15580
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/physical-design-volumes-and-retention.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 6354
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/domain/domain-model.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2725
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-overstock-analysis.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3420
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/project-manifest.yaml",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 635
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-accessibility.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 6883
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/docs/architecture-context-pack.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 5244
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/scope-and-boundaries.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 767
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/assumptions-dependencies-open-questions.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 11523
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/forecasting.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 9510
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/08-approved-patterns-templates/prism-build-stage-pattern.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 5568
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-dashboard.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4882
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-context.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1458
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-roles-and-access-control.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2803
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/open-questions.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 30196
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/docs/file-inventory.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10141
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-current-device-inventory.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3798
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-design-rules.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 37427
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-ui-layer.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 9761
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/schema-map.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10854
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-atm-usage.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3514
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/06-quality-security/access-control-and-security-relevant-requirements.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1354
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-availability.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3690
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/seed-data.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4319
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/delivery-model-and-gates.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10222
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/default-threshold-settings.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2153
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/03-design-architecture/navigation-and-routes.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1767
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/product-manifest.yaml",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 312
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/04-security-privacy-regulatory/context-handling-baseline.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1276
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/repositories-and-local-development.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 9471
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/crossroads-abs-obligations.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4907
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/08-evidence-decisions/source-index.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 7324
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/04-data-ai/conceptual-data-dictionary.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 3797
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/astra.yaml",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4888
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/03-engineering-architecture/prism-agent-instructions.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 7463
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/docs/source-authority-and-provenance.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2272
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-atm-cash-replenish-history.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4212
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/05-data-ai-governance/source-grounding-and-ai-output-standard.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 909
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/configuration-and-rules.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 13429
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/08-evidence-decisions/decision-log.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 23912
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/01-business-product/business-rules.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4952
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/docs/test-harness-context-pack.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 2583
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-profile.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1429
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/breaches-alerts-and-user-inputs.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 17186
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/integrations/ingestion-staging-and-reconciliation.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 40780
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/README.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 7509
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/api-contract.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 11340
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/global/08-approved-patterns-templates/retrieval-friendly-content-pattern.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 862
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/00-governance/source-intake-status.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 1512
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/cash-facts.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 21204
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-settings.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4668
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/mysql-implementation-patterns.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10511
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-branch-cash-positioning.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4377
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/reference-data.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 16619
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/05-delivery/harness/source-shapes.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 10693
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/automation-cash-intelligence/02-requirements/req-tcr-device-health.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 4355
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/architecture/platform-and-services.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 6502
+    },
+    {
+      "path": "1492375953:cash-intelligence-golden-repo/cash-intelligence/data/lineage-register.md",
+      "chunkIndex": 0,
+      "score": 1,
+      "size": 26934
+    }
+  ],
+  "warnings": []
+}
